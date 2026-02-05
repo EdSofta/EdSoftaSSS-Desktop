@@ -1,0 +1,41 @@
+{
+  "name": "electron",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-rebuild": "^3.2.9"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.5.0",
+    "node-machine-id": "^1.1.12",
+    "sqlite3": "^5.1.7"
+  },
+
+  "build": {
+    "appId": "com.edsofta.desktop",
+    "productName": "EdSofta App",
+    "files": [
+      "**/*"
+    ],
+    "directories": {
+      "buildResources": "assets"
+    },
+"win": {
+  "icon": "assets/edlogo.ico"
+},
+"mac": {
+  "icon": "assets/edlogo.icns"
+}
+
+  }
+}
